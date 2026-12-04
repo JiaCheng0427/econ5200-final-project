@@ -1,0 +1,15 @@
+{
+    "question": "Should states expand Medicaid to reduce uninsured rates?",
+    "design": "Difference-in-Differences",
+    "estimand": "Average treatment effect on the treated",
+    "estimate": -1.1770701754385946,
+    "se": 0.57157190408494,
+    "ci_low": -2.3297547757044867,
+    "ci_high": -0.024385575172702234,
+    "n": 308,
+    "unit": "percentage points",
+    "baseline": 11.233333333333333,
+    "robustness_value": 0.25091700669185624,
+    "p_value": 0.04554792930223163,
+    "decision_threshold": 1.0
+}
